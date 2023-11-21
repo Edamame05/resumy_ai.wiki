@@ -18,9 +18,10 @@
 3、60 秒であなたの経歴に沿った応募書類の概要が完成！
 
 （社名等の情報は AI 生成後に入力する必要があります）
-![項目に沿って入力](./assets/base_1.png)
-![経歴書の項目が一括で生成されます](./assets/base_2.png)
-![文章を変更したい場合は納得がいくまで編集可能](./assets/base_2.png)
+![項目に沿って入力](https://github.com/Edamame05/resumy_ai/blob/main/assets/base_1.png)
+
+![経歴書の項目が一括で生成されます](https://github.com/Edamame05/resumy_ai/blob/main/assets/base_2.png)
+![文章を変更したい場合は納得がいくまで編集可能](https://github.com/Edamame05/resumy_ai/blob/main/assets/base_3.png)
 
 #サービスの無料提供
 
